@@ -3,6 +3,9 @@ name: Practice CI Pipeline
 on:
   push:
     branches: [ "main" ]
+    
+  pull_request:
+    branches: [ "main" ]
 
 jobs:
   test-code:
